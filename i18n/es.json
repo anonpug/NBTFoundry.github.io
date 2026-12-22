@@ -98,6 +98,10 @@
     "mdeck-engine-codes": {
       "summary": "Códigos de avería de 12 unidades de control, borrables en 8 de ellas con el coche parado; cada borrado se comprueba con una nueva lectura."
     },
+    "garagebook": {
+      "title": "Libreta de mantenimiento",
+      "summary": "Una libreta de mantenimiento: anota trabajos, define tus propios intervalos, controla las piezas montadas y consulta qué toca después."
+    },
     "aura": {
       "summary": "Escenas animadas y tranquilas para la pantalla iDrive: barras de espectro, una chimenea real y una cascada de montaña, elegidas en una galería."
     }

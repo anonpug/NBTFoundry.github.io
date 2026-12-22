@@ -178,6 +178,17 @@
    }
   },
   {
+   "id": "garagebook",
+   "repo": "NBTFoundry/community-apps",
+   "name": "GarageBook",
+   "title": "Service notebook",
+   "summary": "A service notebook: log jobs, set your own intervals, track fitted parts and see what is due next.",
+   "license": "MPL-2.0",
+   "category": "tool",
+   "cover": "screens/garagebook.webp",
+   "iconSource": "release/icon.png"
+  },
+  {
    "id": "aura",
    "repo": "NBTFoundry/community-apps",
    "name": "Aura",

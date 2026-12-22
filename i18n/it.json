@@ -98,6 +98,10 @@
     "mdeck-engine-codes": {
       "summary": "Codici di errore di 12 centraline, cancellabili su 8 di esse a vettura ferma; ogni cancellazione è verificata da una nuova lettura."
     },
+    "garagebook": {
+      "title": "Libretto di manutenzione",
+      "summary": "Un libretto di manutenzione: registra i lavori, imposta i tuoi intervalli, segui i pezzi montati e vedi cosa scade prossimamente."
+    },
     "aura": {
       "summary": "Scene animate rilassanti per lo schermo iDrive: barre di spettro, un vero caminetto e una cascata di montagna, scelti da una galleria."
     }
